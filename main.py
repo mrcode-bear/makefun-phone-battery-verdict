@@ -5,6 +5,8 @@ honest verdict on its owner's life choices, with one painfully
 specific everyday detail doing the damage. Revised after review:
 the verdict stays one line, the charger stays the punchline.
 Second pass: trimmed nothing, the ex's story stays in.
+Revision note (2026-12-14): comment-only touch-up, entry unchanged.
+Approved for submission 2026-12-14; wording left exactly as reviewed.
 """
 import os
 
