@@ -2,7 +2,8 @@
 
 One line, spoken by a phone battery in its final 3%: a brutally
 honest verdict on its owner's life choices, with one painfully
-specific everyday detail doing the damage.
+specific everyday detail doing the damage. Revised after review:
+the verdict stays one line, the charger stays the punchline.
 """
 import os
 
