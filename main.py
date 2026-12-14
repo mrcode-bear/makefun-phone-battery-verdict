@@ -1,23 +1,17 @@
-"""What Your Phone Battery Really Thinks of You Wins entry.
+"""What Your Phone Battery Really Thinks of You.
 
-Writes one line, 18 words and inside the 200-character gate, in the
-voice of a phone battery down to its last 3% charge, to
-/output/entry.txt.
+One line, spoken by a phone battery in its final 3%: a brutally
+honest verdict on its owner's life choices, with one painfully
+specific everyday detail doing the damage.
 """
-
 import os
 
-LINE = (
-    "3% left: you spent me on a hotspot, a flashlight, and filming "
-    "fireworks you'll never watch. Bold budgeting."
+ENTRY = (
+    "I'm at 3% and you're brightness-maxing your ex's story in a Grab "
+    "like it's a job interview; plug me in, denial isn't a power source."
 )
 
-
-def main() -> None:
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(LINE + "\n")
-
-
-if __name__ == "__main__":
-    main()
+os.makedirs("/output", exist_ok=True)
+with open("/output/entry.txt", "w", encoding="utf-8") as fh:
+    fh.write(ENTRY + "\n")
+print(ENTRY)
